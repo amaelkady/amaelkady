@@ -10,9 +10,6 @@
 Earthquake engineering | Steel and composite steel-concrete structures | Finite element modeling | Nonlinear analysis | Performance-based design
 
 <p align="center">
-
  <img width="1214" height="206" alt="Banner" src="https://github.com/user-attachments/assets/c5905b3a-977f-441b-8245-ea09ef760a4e" />
-
 </p>
-
 <br>
